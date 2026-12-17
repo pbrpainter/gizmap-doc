@@ -1,0 +1,14 @@
+site_name: GizMap
+nav:
+   - index.md
+   - getting_started.md
+   - using_gizmap.md
+   - mapping_setup.md
+   - decals.md
+   - pbr_painter.md
+   - preferences.md
+   - troubleshooting.md
+   - change_log.md
+   - final_note.md
+theme: readthedocs
+use_directory_urls: false
