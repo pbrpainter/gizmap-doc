@@ -108,6 +108,20 @@
 <p>The below shows the <em>major</em> changes made to the addon over previous versions. Note that not all <em>minor</em> changes are mentioned.</p>
 <ul>
 <li>
+<p><strong>v1.5.0:</strong></p>
+<ul>
+<li>No need to apply transforms anymore: GizMap now works on objects that are moved, rotated, scaled or mirrored, and with an object (such as an empty) set in the Texture Coordinate node</li>
+<li>Added Esc to cancel a drag, putting the mapping back where it was</li>
+<li>Added Check for updates to the addon preferences</li>
+<li>Rotate and scale with Object mapping now pivot around the point you click, like UV mapping</li>
+<li>Fixed Blender freezing at the start of a drag on dense meshes</li>
+<li>Fixed several decal bugs (decals jumping when first rotated or scaled, including PBR Painter's GizMap Decal mapping, and a decal's rotation being reset)</li>
+<li>Fixed changed shortcuts being lost when reinstalling GizMap or restarting Blender 4.2+</li>
+<li>The shortcuts' mouse button can now only be set to Left, Middle or Right</li>
+<li>Several minor bug fixes (UV Map nodes, perspective views, UV mapping with a non-uniform scale, rotation jumping on the first mouse move, PBR Painter Box-mapped masks and duplicate warnings)</li>
+</ul>
+</li>
+<li>
 <p><strong>v1.4.0:</strong></p>
 <ul>
 <li>Port to Blender 5 (maintaining compatibility with earlier Blender versions)</li>
