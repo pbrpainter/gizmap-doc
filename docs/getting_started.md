@@ -8,9 +8,9 @@ When you purchase GizMap, you will have access to two .zip files that contain th
 
 *************
 
-**IMPORTANT:** If you are using Blender 4.2+, install the addon using **gizmap-X.X.X.zip** (where X.X.X is the version number).
+**IMPORTANT:** If you are using Blender 4.2+, install the addon using **gizmap-1.5.0.zip**.
 
-For earlier versions of Blender (3.0 to 4.1), you will need to use **__legacy__gizmap-X.X.X.zip,** otherwise it will not install.
+For earlier versions of Blender (3.0 to 4.1), you will need to use **__legacy__gizmap-1.5.0.zip,** otherwise it will not install.
 
 *************
 
