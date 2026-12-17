@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Mapping Setup - GizMap</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Mapping Setup";
+        var mkdocs_page_input_path = "mapping_setup.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> GizMap
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="getting_started.html">Getting Started</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="using_gizmap.html">Using GizMap</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Mapping Setup</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#what-gizmap-needs">What GizMap Needs</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#uv-mapping">UV Mapping</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#object-mapping">Object Mapping</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#which-mapping-node-gizmap-uses">Which Mapping Node GizMap Uses</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#the-gizmap-panel">The GizMap Panel</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="decals.html">Decals</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pbr_painter.html">Using GizMap in PBR Painter</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="preferences.html">Preferences</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="change_log.html">Changelog</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="final_note.html">A Final Note</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">GizMap</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Mapping Setup</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="mapping-setup">Mapping Setup</h1>
+<p>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IO5Qw07h9gI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</p>
+
+<p>GizMap controls a material's <em>Mapping</em> node. This page explains what setup GizMap works with, how it chooses which Mapping node to use, and the GizMap panel in the Shader Editor. If you are using PBR Painter, none of this is needed: see <a href="pbr_painter.html">Using GizMap in PBR Painter</a>.</p>
+<h2 id="what-gizmap-needs">What GizMap Needs</h2>
+<p>The material needs a <em>Mapping</em> node, with its <em>Type</em> set to <strong>Point</strong> (the default). Its <em>Vector</em> input needs to be connected to one of these:</p>
+<ul>
+<li><strong>UV:</strong> The <em>UV</em> output of a <em>Texture Coordinate</em> node, or a <em>UV Map</em> node. GizMap uses the UV map chosen in the UV Map node, or otherwise the object's active UV map.</li>
+<li><strong>Object:</strong> The <em>Object</em> output of a <em>Texture Coordinate</em> node.</li>
+</ul>
+<p>Other outputs, like <em>Generated</em>, aren't supported.</p>
+<p>The input you are changing must not have anything connected to it: for example, to rotate, the Mapping node's <em>Rotation</em> input must be unconnected.</p>
+<p>Anything after the Mapping node is up to you. It can feed an image texture, a full set of PBR textures, a noise texture or any other node setup, and GizMap will move, rotate and scale it in the same way.</p>
+<h2 id="uv-mapping">UV Mapping</h2>
+<p>With UV mapping, GizMap moves the texture in UV space, so it follows your UV map. Dragging a texture across a UV seam makes it jump to wherever that part of the mesh is in the UV map, which is often what you want for textures that follow the UV layout, but not for decals that need to cross seams. For those, see <a href="decals.html">Decals</a>.</p>
+<p>UV mapping rotates around one axis only, so GizMap sets the Mapping node's X and Y rotation to zero.</p>
+<h2 id="object-mapping">Object Mapping</h2>
+<p>With Object mapping, the texture is placed using the object's own coordinates. When you rotate, it turns around the direction of the face you click (see <a href="using_gizmap.html#rotate">Using GizMap</a>).</p>
+<p>If you set an object in the Texture Coordinate node's <em>Object</em> field, for example an empty, the texture is placed using that object's coordinates instead, and GizMap works in that object's space, so it still follows your cursor.</p>
+<h2 id="which-mapping-node-gizmap-uses">Which Mapping Node GizMap Uses</h2>
+<p>If the material has only one Mapping node, GizMap finds it automatically, so there's nothing to select.</p>
+<p>If there are several, GizMap shows the warning <em>"Multiple Mapping nodes found in material's node tree. Please select one."</em> Select the Mapping node you want in the Shader Editor, and GizMap will use that one. You can then select another to control that one instead.</p>
+<p>Mapping nodes inside node groups work as well. Either select the group node, and GizMap looks for the Mapping node inside it, or go into the group (<em>Tab</em>), and GizMap uses the Mapping node in there. As before, if the group has more than one Mapping node, select the one you want.</p>
+<p>If your object has more than one material, GizMap uses the material of the face you click. If that's the material shown in the Shader Editor, your selection there is used; for the other materials, GizMap uses their selected Mapping node, or their only one.</p>
+<h2 id="the-gizmap-panel">The GizMap Panel</h2>
+<p>The GizMap panel is in the sidebar of the Shader Editor (press <em>N</em>), in the <em>GizMap</em> tab. It shows <em>"Select a Mapping node to continue..."</em> until you select a Mapping node, and then shows these options:</p>
+<ul>
+<li><strong>Reset Mapping:</strong> Resets the Mapping node's location, rotation and scale. This uses Blender's Node Wrangler addon, so Node Wrangler needs to be enabled.</li>
+<li><strong>Swap to Object mapping / Swap to UV mapping:</strong> When the Mapping node is connected to a Texture Coordinate node, this swaps it between the <em>UV</em> and <em>Object</em> outputs.</li>
+<li><strong>Use Decal Object Mapping</strong> and <strong>Generate Depth Mask:</strong> With Object mapping, these set the Mapping node up for decals. See <a href="decals.html">Decals</a>.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="using_gizmap.html" class="btn btn-neutral float-left" title="Using GizMap"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="decals.html" class="btn btn-neutral float-right" title="Decals">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="using_gizmap.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="decals.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

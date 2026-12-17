@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="description" content="None" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>GizMap</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Home";
+        var mkdocs_page_input_path = "index.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> GizMap
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Home</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#where-to-get-gizmap">Where to Get GizMap</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#documentation-layout">Documentation Layout</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#discord-server">Discord Server</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="getting_started.html">Getting Started</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="using_gizmap.html">Using GizMap</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="mapping_setup.html">Mapping Setup</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="decals.html">Decals</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pbr_painter.html">Using GizMap in PBR Painter</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="preferences.html">Preferences</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="change_log.html">Changelog</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="final_note.html">A Final Note</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">GizMap</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Home</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <div style="text-align: right"> Version: 1.4.0 </div>
+
+<h1 id="overview">Overview</h1>
+<p>GizMap is a Blender addon that lets you move, rotate and scale a material's texture mapping by clicking and dragging directly on your model in the 3D Viewport. Grab any point of a texture and drag it to wherever you want it on the mesh, rotate it around the point you clicked, or scale it from that point, all without touching the values in the Mapping node.</p>
+<p>This documentation covers GizMap for Blender 3.0 to 5.3.</p>
+<p>Because GizMap only controls the Mapping node, it works with anything connected after it: image textures, full PBR materials, decals, procedural textures like noise, and so on. It works with UV mapping and Object mapping, and it is built into <a href="https://superhivemarket.com/products/pbr-painter">PBR Painter</a>, where it controls the mapping of layers and masks without any setup.</p>
+<p>Each page of this documentation covers a topic in full, so you can learn everything you need from the written documentation alone. Most pages also have the relevant video at the top, if you prefer to watch, or want to see things in action. The videos were recorded with earlier versions of GizMap, so where they differ from the written pages, the written pages are up to date.</p>
+<h2 id="where-to-get-gizmap">Where to Get GizMap</h2>
+<p>GizMap is currently available at these locations:</p>
+<p><a href="https://superhivemarket.com/products/gizmap">Superhive (formerly Blender Market)</a>
+<br/><a href="https://bytebrushstudio.gumroad.com/l/gizmap">Gumroad</a></p>
+<h2 id="documentation-layout">Documentation Layout</h2>
+<p>The panel on the left-hand side of the screen contains everything you'll need to get started with GizMap and to use as a reference while you work:</p>
+<ul>
+<li><a href="getting_started.html">Getting Started</a>: installing GizMap and your first drag</li>
+<li><a href="using_gizmap.html">Using GizMap</a>: moving, rotating and scaling textures in the 3D Viewport</li>
+<li><a href="mapping_setup.html">Mapping Setup</a>: which materials GizMap works with, and the GizMap panel in the Shader Editor</li>
+<li><a href="decals.html">Decals</a>: placing images as decals with object mapping</li>
+<li><a href="pbr_painter.html">Using GizMap in PBR Painter</a>: layers, masks and GizMap Decal mapping</li>
+<li><a href="preferences.html">Preferences</a>: the gizmo, scale sensitivity and shortcuts</li>
+<li><a href="troubleshooting.html">Troubleshooting</a>: what GizMap's warnings mean and how to fix them</li>
+</ul>
+<h2 id="discord-server">Discord Server</h2>
+<p>Please feel free to join me and other users in the <a href="https://discord.gg/8PZq9x2fvB">PBR Painter Discord server</a>, where you can ask questions about GizMap, report bugs or share your work.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="getting_started.html" class="btn btn-neutral float-right" title="Getting Started">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+    
+      <span><a href="getting_started.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
+
+<!--
+MkDocs version : 1.6.1
+Build Date UTC : 2026-12-17 15:57:30.577873+00:00
+-->

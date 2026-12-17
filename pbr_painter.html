@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Using GizMap in PBR Painter - GizMap</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Using GizMap in PBR Painter";
+        var mkdocs_page_input_path = "pbr_painter.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> GizMap
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="getting_started.html">Getting Started</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="using_gizmap.html">Using GizMap</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="mapping_setup.html">Mapping Setup</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="decals.html">Decals</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Using GizMap in PBR Painter</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#layers">Layers</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#masks">Masks</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#decals">Decals</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="preferences.html">Preferences</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="change_log.html">Changelog</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="final_note.html">A Final Note</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">GizMap</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Using GizMap in PBR Painter</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="using-gizmap-in-pbr-painter">Using GizMap in PBR Painter</h1>
+<p>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/261ijc_VGvs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</p>
+
+<p>GizMap is built into <a href="https://superhivemarket.com/products/pbr-painter">PBR Painter</a>, so you can control the mapping of your layers and masks directly in the 3D Viewport, without any setup. This page explains what GizMap controls in a PBR Painter material, and how to use it for decals. The shortcuts and how translate, rotate and scale work are the same as everywhere else: see <a href="using_gizmap.html">Using GizMap</a>.</p>
+<h2 id="layers">Layers</h2>
+<p>Select a layer in PBR Painter and use GizMap as normal. If the channel you have selected in the layer uses an <em>Image Texture</em>, GizMap controls the layer's mapping, so you can move, rotate and scale its image textures. This works for a single image, a full set of PBR textures (for example from the multi-texture import), or a PBR decal.</p>
+<p>How it behaves depends on the layer's <em>Mapping</em>:</p>
+<ul>
+<li><strong>UV:</strong> GizMap moves the textures in UV space, so they follow your UV map, as described in <a href="mapping_setup.html#uv-mapping">Mapping Setup</a>.</li>
+<li><strong>Box (PBR Painter):</strong> The textures are projected from the three axes, and rotating turns them around the axis that is projected onto the face you click.</li>
+<li><strong>GizMap Decal:</strong> See <a href="#decals">Decals</a> below.</li>
+<li><strong>Box (Blender):</strong> Not supported by GizMap.</li>
+</ul>
+<p>For <em>Custom Nodes</em> layers, GizMap uses the Mapping node in your custom node setup, found in the same way as in any other material (see <a href="mapping_setup.html#which-mapping-node-gizmap-uses">Mapping Setup</a>). <em>Multipaint</em> layers aren't supported.</p>
+<h2 id="masks">Masks</h2>
+<p>GizMap also controls the mapping of masks: procedural masks, gradient masks, smart masks and image texture masks (unless they are linked to the layer's mapping with <em>Link to PBR texture mapping</em>, in which case they move with the layer).</p>
+<p>Which one GizMap controls depends on what you are looking at:</p>
+<ol>
+<li>If you are previewing a mask (<strong>Preview Mask</strong>), GizMap controls that mask.</li>
+<li>Otherwise, if the layer's selected channel uses an image texture, GizMap controls the layer's mapping.</li>
+<li>Otherwise, GizMap controls the selected mask.</li>
+</ol>
+<p>This is designed so that you don't need to think about it: when you want to adjust a mask, preview it, and when you stop previewing it, GizMap goes back to the layer's image textures.</p>
+<p>Masks work with both <em>Object</em> and <em>UV</em> mapping, just like layers.</p>
+<h2 id="decals">Decals</h2>
+<p>There are two ways to use a layer as a decal with GizMap.</p>
+<p>The first is to use UV mapping, as with any image texture. Change the image's extension from <em>Repeat</em> to <em>Clip</em> so it only appears once (for a PBR decal with an opacity mask, it's easiest to change this on the mask). This works well, but the decal can't cross UV seams, and jumps between UV islands as you drag it.</p>
+<p>The second is to set the layer's <em>Mapping</em> to <strong>GizMap Decal</strong>, which places the decal using object mapping instead of the UV map, so it can go anywhere on your model, including over seams. PBR Painter sets the images to <em>Clip</em> for you. Then use GizMap to place it:</p>
+<ul>
+<li><strong>Translate</strong> places the decal where you click, facing out from the surface, and moves it across the mesh as you drag.</li>
+<li><strong>Rotate</strong> turns the decal around its centre.</li>
+<li><strong>Scale</strong> scales the decal around its centre.</li>
+</ul>
+<p>By default, the centre of the image is lined up with the gizmo. Change the <em>Location</em> in the layer's mapping settings to offset it, and the offset is kept as you move the decal around.</p>
+<p>Because the image is projected through the whole object, it also appears on the other side of your model. Click <strong>Add depth mask</strong> to add a <em>GizMap Depth Mask</em> mask to the layer, which hides the decal beyond a certain depth. Adjust its <em>Threshold</em> to choose how far into the model, and how far around curved surfaces, the decal goes.</p>
+<p>GizMap Decal mapping needs GizMap v1.3 or later.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="decals.html" class="btn btn-neutral float-left" title="Decals"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="preferences.html" class="btn btn-neutral float-right" title="Preferences">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="decals.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="preferences.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
